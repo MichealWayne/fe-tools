@@ -514,6 +514,7 @@
 <a href="https://motion.dev/docs/react" target="_blank">Motion for React</a> | `motion` | 原 Framer Motion，提供 React 动画、布局过渡和手势交互能力。
 <a href="http://danilowoz.com/create-content-loader/" target="_blank">react-content-loader 文档</a> | `create-content-loader` | react版SVG骨架屏插件。
 <a href="https://ui.shadcn.com/" target="_blank"> shadcn-ui 文档</a> | `shadcn` | shadcn，原子、灵活的UI组件库。
+<a href="https://gelatinui.com/" target="_blank">Gelatin UI</a> | `React` `shadcn` | 可在线预览并按需安装源码的 React 组件和页面区块，提供免费和付费内容。
 <a href="https://www.radix-ui.com/" target="_blank">Radix UI</a> | `radix-ui` | Headless UI 基础组件库，shadcn/ui 等生态常用底层能力。
 <a href="https://react-spectrum.adobe.com/react-aria/" target="_blank">React Aria</a> | `react-aria` | Adobe 的无障碍 React 行为/组件基础能力。
 <a href="https://ant.design/docs/react/getting-started-cn" target="_blank">antd 文档</a> | `antd` | ant design，PC UI组件库。
