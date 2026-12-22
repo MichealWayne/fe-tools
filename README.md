@@ -384,6 +384,7 @@
 <a href="https://www.babylonjs.com/" target="_blank">BabylonJS</a> | `BabylonJS` | 功能强大的 Web 3D 游戏和渲染引擎；与 1.4.1 的 babylon.js 为同一生态。
 <a href="https://github.com/sarcadass/granim.js#readme" target="_blank">GranimJs</a> | `granimjs` | 用于创建流体和交互式渐变的动画js库，仅17k。
 <a href="https://catdad.github.io/canvas-confetti/" target="_blank">canvas-confetti</a> | `confetti` | 轻量的js canvas礼花特效库。
+<a href="https://github.com/anriku-ventures/webgpu-storm-clouds" target="_blank">WebGPU storm clouds</a> | `webgpu-storm-clouds` | 用 WebGPU 在 canvas 上绘制积云、雷暴云和闪电，演示页可查看各渲染步骤的 WGSL 源码。
 
 #### 1.4.9 移动端手势
 地址 | 标签 | 说明

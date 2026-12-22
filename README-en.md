@@ -399,6 +399,7 @@ Contents:
 | https://www.babylonjs.com/                    | BabylonJS       | Powerful, polished, open game and 3D rendering engine.                                      |
 | https://github.com/sarcadass/granim.js#readme | granimjs        | A 17k animation JS library for creating fluid and interactive gradients.                    |
 | https://catdad.github.io/canvas-confetti/     | canvas-confetti | performant confetti animation in the browser.                                               |
+| https://github.com/anriku-ventures/webgpu-storm-clouds | webgpu-storm-clouds | Renders clouds and lightning on a canvas with WebGPU. The demo shows the WGSL for each rendering pass. |
 
 ### 1.4.9 Mobile Gesture
 
